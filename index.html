@@ -1,422 +1,589 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Perfumaria da Maria - Beleza, elegância e personalidade.">
-    <title>Perfumaria da Maria</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brasa Burger | Hambúrguer Artesanal</title>
 
-    <style>
-        /* CONFIGURAÇÕES GERAIS */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 
-        html {
-            scroll-behavior: smooth;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #fbf8f2;
-            color: #49382e;
-        }
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8f5ef;
+    color: #211a16;
+}
 
-        /* CABEÇALHO */
-        header {
-            background: #49382e;
-            color: #fff;
-            text-align: center;
-            padding: 30px 15px;
-        }
+header {
+    background: #17120f;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        header h1 {
-            font-family: Georgia, serif;
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
+.logo {
+    font: 700 27px 'Oswald';
+    color: #f07818;
+}
 
-        header p {
-            color: #d5b477;
-            font-size: 12px;
-            letter-spacing: 3px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
 
-        /* APRESENTAÇÃO */
-        .hero {
-            max-width: 1250px;
-            margin: auto;
-            padding: 75px 7%;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 45px;
-        }
+nav a:hover {
+    color: #f07818;
+}
 
-        .hero-content {
-            flex: 1;
-        }
+.cart-button {
+    background: #f07818;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
 
-        .hero h2 {
-            font-family: Georgia, serif;
-            font-size: 45px;
-            margin-bottom: 20px;
-        }
+.hero {
+    background: #17120f;
+    color: white;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
 
-        .hero p {
-            color: #766252;
-            font-size: 17px;
-            line-height: 1.8;
-        }
+.hero h1 {
+    font: 700 65px 'Oswald';
+    line-height: 1.1;
+}
 
-        .hero img {
-            width: 43%;
-            height: 340px;
-            object-fit: cover;
-            border-radius: 180px 180px 15px 15px;
-            border: 5px solid #d5b477;
-        }
+.hero h1 span {
+    color: #f07818;
+}
 
-        /* CATÁLOGO DE PERFUMES */
-        .catalog {
-            padding: 65px 7%;
-            text-align: center;
-        }
+.hero p {
+    margin: 20px 0;
+    color: #ccc;
+    max-width: 450px;
+    line-height: 1.7;
+}
 
-        .section-title {
-            font-family: Georgia, serif;
-            font-size: 34px;
-            margin-bottom: 12px;
-        }
+.hero img {
+    width: 40%;
+    max-width: 400px;
+    border-radius: 20px;
+    border: 7px solid #f07818;
+}
 
-        .section-description {
-            color: #766252;
-            margin-bottom: 40px;
-            line-height: 1.6;
-        }
+.btn {
+    display: inline-block;
+    background: #f07818;
+    color: #17120f;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 800;
+    border-radius: 5px;
+}
 
-        .products {
-            max-width: 1150px;
-            margin: auto;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 25px;
-        }
+.menu {
+    padding: 70px 8%;
+}
 
-        .product {
-            width: calc((100% - 50px) / 3);
-            background: #fff;
-            border-radius: 12px;
-            padding: 16px;
-            text-align: left;
-            box-shadow: 0 5px 20px rgba(73, 56, 46, 0.09);
-            transition: transform 0.3s;
-        }
+.menu h2 {
+    font: 700 42px 'Oswald';
+    margin-bottom: 10px;
+}
 
-        .product:hover {
-            transform: translateY(-5px);
-        }
+.menu h2 span {
+    color: #f07818;
+}
 
-        .product img {
-            width: 100%;
-            height: 245px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
+.subtitle {
+    color: #777;
+    margin-bottom: 35px;
+}
 
-        .product h3 {
-            font-family: Georgia, serif;
-            font-size: 23px;
-            margin: 18px 0 10px;
-        }
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
 
-        .product p {
-            color: #766252;
-            font-size: 14px;
-            line-height: 1.6;
-            min-height: 45px;
-        }
+.filters button {
+    padding: 12px 20px;
+    border: none;
+    background: #211a16;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
 
-        .product a {
-            display: block;
-            margin-top: 18px;
-            padding: 13px;
-            text-align: center;
-            text-decoration: none;
-            background: #49382e;
-            color: #fff;
-            border-radius: 6px;
-            transition: background 0.3s;
-        }
+.filters button:hover,
+.filters button.active {
+    background: #f07818;
+    color: #17120f;
+}
 
-        .product a:hover {
-            background: #725943;
-        }
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
 
-        /* CATEGORIAS */
-        .categories {
-            padding: 70px 7%;
-            text-align: center;
-            background: #f3ede3;
-        }
+.product {
+    display: flex;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000012;
+    min-height: 210px;
+}
 
-        .category-list {
-            max-width: 1050px;
-            margin: 45px auto 0;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 40px 25px;
-        }
+.product img {
+    width: 40%;
+    object-fit: cover;
+}
 
-        .category {
-            width: calc(25% - 20px);
-        }
+.product-info {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
 
-        .category img {
-            width: 155px;
-            height: 155px;
-            max-width: 100%;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 4px solid #d5b477;
-            padding: 4px;
-            background: #fff;
-            transition: transform 0.3s;
-        }
+.product h3 {
+    font: 600 24px 'Oswald';
+    color: #e96d14;
+    margin-bottom: 10px;
+}
 
-        .category img:hover {
-            transform: scale(1.05);
-        }
+.product p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
 
-        .category h3 {
-            font-family: Georgia, serif;
-            font-size: 18px;
-            margin-top: 14px;
-            color: #49382e;
-        }
+.price {
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
 
-        /* RODAPÉ */
-        footer {
-            background: #49382e;
-            color: #fff;
-            text-align: center;
-            padding: 35px 15px;
-            line-height: 1.9;
-        }
+.add {
+    background: #ed6b13;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: 800;
+    border-radius: 4px;
+}
 
-        footer h3 {
-            font-family: Georgia, serif;
-            font-size: 23px;
-        }
+.add:hover {
+    background: #ff8a2d;
+}
 
-        footer p {
-            color: #e3c58b;
-            font-size: 14px;
-        }
+.promo {
+    background: #211a16;
+    color: white;
+    padding: 55px 8%;
+    text-align: center;
+}
 
-        /* TABLETS */
-        @media (max-width: 850px) {
-            .product {
-                width: calc((100% - 25px) / 2);
-            }
+.promo h2 {
+    font: 700 35px 'Oswald';
+    margin-bottom: 15px;
+}
 
-            .category {
-                width: calc(33.333% - 20px);
-            }
+.promo span {
+    color: #f07818;
+}
 
-            .hero h2 {
-                font-size: 36px;
-            }
-        }
+footer {
+    background: #17120f;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
 
-        /* CELULARES */
-        @media (max-width: 550px) {
-            header h1 {
-                font-size: 29px;
-            }
+footer p {
+    color: #aaa;
+    margin-top: 10px;
+}
 
-            header p {
-                letter-spacing: 2px;
-            }
+.cart {
+    position: fixed;
+    right: -420px;
+    top: 0;
+    width: 400px;
+    max-width: 100%;
+    height: 100vh;
+    background: white;
+    padding: 25px;
+    z-index: 10;
+    transition: .3s;
+    overflow-y: auto;
+}
 
-            .hero {
-                flex-direction: column;
-                text-align: center;
-                padding: 50px 7%;
-            }
+.cart.open {
+    right: 0;
+}
 
-            .hero h2 {
-                font-size: 34px;
-            }
+.cart h2 {
+    font: 700 30px 'Oswald';
+    margin-bottom: 20px;
+}
 
-            .hero img {
-                width: 100%;
-                height: 260px;
-            }
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    gap: 10px;
+}
 
-            .catalog,
-            .categories {
-                padding: 50px 6%;
-            }
+.cart-item button {
+    padding: 4px 9px;
+    cursor: pointer;
+}
 
-            .section-title {
-                font-size: 28px;
-            }
+.close {
+    float: right;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
 
-            .product {
-                width: 100%;
-            }
+.checkout {
+    width: 100%;
+    background: #ed6b13;
+    border: none;
+    padding: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 20px;
+}
 
-            .category {
-                width: calc(50% - 15px);
-            }
+@media(max-width: 800px) {
+    header {
+        padding: 18px 5%;
+    }
 
-            .category img {
-                width: 125px;
-                height: 125px;
-            }
-        }
-    </style>
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero img {
+        width: 85%;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 430px) {
+    .product {
+        flex-direction: column;
+    }
+
+    .product img {
+        width: 100%;
+        height: 190px;
+    }
+
+    .menu h2 {
+        font-size: 32px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- CABEÇALHO -->
-    <header>
-        <h1>Perfumaria da Maria</h1>
-        <p>BELEZA • ELEGÂNCIA • PERSONALIDADE</p>
-    </header>
+<header>
+    <div class="logo">🔥 BRASA BURGER</div>
 
-    <main>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
 
-        <!-- APRESENTAÇÃO -->
-        <section class="hero">
-            <div class="hero-content">
-                <h2>Conheça nossos perfumes</h2>
+    <button class="cart-button" onclick="abrirCarrinho()">
+        🛒 Pedido (<span id="quantidade">0</span>)
+    </button>
+</header>
 
-                <p>
-                    Trabalhamos com fragrâncias nacionais e importadas,
-                    selecionadas para todos os estilos e personalidades.
-                    Tudo o que você procura em beleza e perfumaria,
-                    em um só lugar.
-                </p>
+<section class="hero" id="inicio">
+    <div>
+        <h1>SEU MOMENTO<br>PEDE <span>BRASA!</span></h1>
+        <p>
+            Pão macio, carne suculenta e aquele cheddar
+            irresistível. Experimente nossos hambúrgueres!
+        </p>
+        <a href="#cardapio" class="btn">VER CARDÁPIO 🍔</a>
+    </div>
+
+    <img src="assets/monster-onion.jpg" alt="Hambúrguer artesanal">
+</section>
+
+<section class="menu" id="cardapio">
+
+    <h2>NOSSO <span>CARDÁPIO</span> 🍔</h2>
+    <p class="subtitle">Escolha seu lanche favorito!</p>
+
+    <div class="filters">
+        <button class="active" onclick="filtrar('todos',this)">Todos</button>
+        <button onclick="filtrar('burger',this)">Hambúrgueres</button>
+        <button onclick="filtrar('bebida',this)">Bebidas</button>
+    </div>
+
+    <div class="products">
+
+        <div class="product" data-categoria="burger">
+            <img src="assets/max-cheddar.jpg" alt="Max Cheddar Burguer">
+            <div class="product-info">
+                <h3>Max Cheddar Burguer</h3>
+                <p>Aquele lanche que você não acredita que ainda não tinha provado.</p>
+                <div class="price">R$ 19,90</div>
+                <button class="add" onclick="adicionar('Max Cheddar Burguer',19.90)">
+                    EU QUERO 🛒
+                </button>
             </div>
+        </div>
 
-            <img
-                src="https://placehold.co/600x450/e8dccb/49382e?text=Perfumaria+da+Maria"
-                alt="Apresentação da Perfumaria da Maria">
-        </section>
-
-        <!-- PRODUTOS -->
-        <section class="catalog">
-
-            <h2 class="section-title">Nossos perfumes</h2>
-
-            <p class="section-description">
-                Encontre a fragrância que combina com você.
-            </p>
-
-            <div class="products">
-
-                <div class="product">
-                    <img src="https://placehold.co/500x350/e8dccb/49382e?text=Lily" alt="Perfume Lily">
-                    <h3>Lily</h3>
-                    <p>Elegância e sofisticação em uma fragrância marcante.</p>
-                    <a href="#">Consulte o preço</a>
-                </div>
-
-                <div class="product">
-                    <img src="https://placehold.co/500x350/e8dccb/49382e?text=Egeo+Dolce" alt="Perfume Egeo Dolce">
-                    <h3>Egeo Dolce</h3>
-                    <p>Uma fragrância doce, divertida e envolvente.</p>
-                    <a href="#">Consulte o preço</a>
-                </div>
-
-                <div class="product">
-                    <img src="https://placehold.co/500x350/e8dccb/49382e?text=Una+Artisan" alt="Perfume Una Artisan">
-                    <h3>Una Artisan</h3>
-                    <p>Personalidade e delicadeza em cada detalhe.</p>
-                    <a href="#">Consulte o preço</a>
-                </div>
-
-                <div class="product">
-                    <img src="https://placehold.co/500x350/e8dccb/49382e?text=Libre" alt="Perfume Libre">
-                    <h3>Libre</h3>
-                    <p>Uma fragrância sofisticada para quem gosta de marcar presença.</p>
-                    <a href="#">Consulte o preço</a>
-                </div>
-
-                <div class="product">
-                    <img src="https://placehold.co/500x350/e8dccb/49382e?text=Floratta+Red" alt="Perfume Floratta Red">
-                    <h3>Floratta Red</h3>
-                    <p>Uma combinação envolvente e cheia de personalidade.</p>
-                    <a href="#">Consulte o preço</a>
-                </div>
-
+        <div class="product" data-categoria="burger">
+            <img src="assets/power-bacon-egg.jpg" alt="Power Bacon Egg">
+            <div class="product-info">
+                <h3>Power Bacon Egg</h3>
+                <p>Especialmente perfeito e saboroso. Impossível comer um só.</p>
+                <div class="price">R$ 23,90</div>
+                <button class="add" onclick="adicionar('Power Bacon Egg',23.90)">
+                    EU QUERO 🛒
+                </button>
             </div>
-        </section>
+        </div>
 
-        <!-- CATEGORIAS -->
-        <section class="categories">
-
-            <h2 class="section-title">Muito além dos perfumes</h2>
-
-            <p class="section-description">
-                Descubra tudo o que temos para você.
-            </p>
-
-            <div class="category-list">
-
-                <div class="category">
-                    <img src="https://placehold.co/300x300/e8dccb/49382e?text=Maquiagens" alt="Maquiagens">
-                    <h3>Maquiagens</h3>
-                </div>
-
-                <div class="category">
-                    <img src="https://placehold.co/300x300/e8dccb/49382e?text=Perfumes" alt="Perfumes">
-                    <h3>Perfumes</h3>
-                </div>
-
-                <div class="category">
-                    <img src="https://placehold.co/300x300/e8dccb/49382e?text=Body+Splash" alt="Body Splash">
-                    <h3>Body Splash</h3>
-                </div>
-
-                <div class="category">
-                    <img src="https://placehold.co/300x300/e8dccb/49382e?text=Cremes" alt="Cremes">
-                    <h3>Cremes</h3>
-                </div>
-
-                <div class="category">
-                    <img src="https://placehold.co/300x300/e8dccb/49382e?text=Sabonetes" alt="Sabonetes">
-                    <h3>Sabonetes</h3>
-                </div>
-
-                <div class="category">
-                    <img src="https://placehold.co/300x300/e8dccb/49382e?text=Rimel" alt="Rímel">
-                    <h3>Rímel</h3>
-                </div>
-
-                <div class="category">
-                    <img src="https://placehold.co/300x300/e8dccb/49382e?text=Batons" alt="Batons">
-                    <h3>Batons</h3>
-                </div>
-
+        <div class="product" data-categoria="burger">
+            <img src="assets/monster-onion.jpg" alt="Monster Onion Burguer">
+            <div class="product-info">
+                <h3>Monster Onion Burguer</h3>
+                <p>Pra todas as fomes e paladares muuuito apurados.</p>
+                <div class="price">R$ 24,90</div>
+                <button class="add" onclick="adicionar('Monster Onion Burguer',24.90)">
+                    EU QUERO 🛒
+                </button>
             </div>
-        </section>
+        </div>
 
-    </main>
+        <div class="product" data-categoria="bebida">
+            <img src="assets/coca-cola-600.jpg" alt="Coca-Cola 600ml">
+            <div class="product-info">
+                <h3>Coca-Cola 600ml</h3>
+                <p>Geladinha para acompanhar seu lanche favorito.</p>
+                <div class="price">R$ 8,00</div>
+                <button class="add" onclick="adicionar('Coca-Cola 600ml',8)">
+                    EU QUERO 🛒
+                </button>
+            </div>
+        </div>
 
-    <!-- RODAPÉ -->
-    <footer>
-        <h3>Perfumaria da Maria</h3>
-        <p>Estúdio de fragrâncias para todos os estilos.</p>
-        <p>© 2026 - Todos os direitos reservados.</p>
-    </footer>
+        <div class="product" data-categoria="bebida">
+            <div style="width:40%;display:grid;place-items:center;background:#e8e5f7;font-size:80px">
+                🥤
+            </div>
+            <div class="product-info">
+                <h3>Coca-Cola Zero 600ml</h3>
+                <p>Todo o sabor, sem açúcar.</p>
+                <div class="price">R$ 8,00</div>
+                <button class="add" onclick="adicionar('Coca-Cola Zero 600ml',8)">
+                    EU QUERO 🛒
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="promo" id="sobre">
+    <h2>🔥 FEITO NA BRASA!</h2>
+    <p>Ingredientes de respeito. <span>Sabor sem miséria!</span></p>
+</section>
+
+<footer>
+    <div class="logo">BRASA BURGER</div>
+    <p>Feito na brasa. Feito pra você. ❤️</p>
+    <p>© 2026 Brasa Burger - Todos os direitos reservados.</p>
+</footer>
+
+<div class="cart" id="carrinho">
+    <button class="close" onclick="fecharCarrinho()">✕</button>
+
+    <h2>🛒 MEU PEDIDO</h2>
+
+    <div id="itens">
+        Seu carrinho está vazio.
+    </div>
+
+    <h3 style="margin-top:25px">
+        Total: <span id="total">R$ 0,00</span>
+    </h3>
+
+    <button class="checkout" onclick="finalizarPedido()">
+        FINALIZAR PELO WHATSAPP
+    </button>
+</div>
+
+<script>
+let carrinho = [];
+
+function adicionar(nome, preco) {
+    let produto = carrinho.find(item => item.nome === nome);
+
+    if (produto) {
+        produto.quantidade++;
+    } else {
+        carrinho.push({
+            nome: nome,
+            preco: preco,
+            quantidade: 1
+        });
+    }
+
+    atualizarCarrinho();
+    alert(nome + " adicionado ao pedido!");
+}
+
+function atualizarCarrinho() {
+    let itens = document.getElementById("itens");
+    let total = 0;
+    let quantidade = 0;
+
+    itens.innerHTML = "";
+
+    carrinho.forEach((produto, index) => {
+        let subtotal = produto.preco * produto.quantidade;
+
+        total += subtotal;
+        quantidade += produto.quantidade;
+
+        itens.innerHTML += `
+            <div class="cart-item">
+                <div>
+                    <strong>${produto.nome}</strong>
+                    <p>${produto.quantidade}x R$ ${produto.preco.toFixed(2).replace('.',',')}</p>
+                </div>
+
+                <div>
+                    <button onclick="alterarQuantidade(${index},-1)">−</button>
+                    <button onclick="alterarQuantidade(${index},1)">+</button>
+                </div>
+            </div>
+        `;
+    });
+
+    if (carrinho.length === 0) {
+        itens.innerHTML = "Seu carrinho está vazio.";
+    }
+
+    document.getElementById("total").innerText =
+        total.toLocaleString("pt-BR", {
+            style: "currency",
+            currency: "BRL"
+        });
+
+    document.getElementById("quantidade").innerText = quantidade;
+}
+
+function alterarQuantidade(index, valor) {
+    carrinho[index].quantidade += valor;
+
+    if (carrinho[index].quantidade <= 0) {
+        carrinho.splice(index, 1);
+    }
+
+    atualizarCarrinho();
+}
+
+function abrirCarrinho() {
+    document.getElementById("carrinho").classList.add("open");
+}
+
+function fecharCarrinho() {
+    document.getElementById("carrinho").classList.remove("open");
+}
+
+function filtrar(categoria, botao) {
+    document.querySelectorAll(".filters button").forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    botao.classList.add("active");
+
+    document.querySelectorAll(".product").forEach(produto => {
+        produto.style.display =
+            categoria === "todos" ||
+            produto.dataset.categoria === categoria
+            ? "flex"
+            : "none";
+    });
+}
+
+function finalizarPedido() {
+    if (carrinho.length === 0) {
+        alert("Adicione algum produto ao carrinho!");
+        return;
+    }
+
+    let mensagem = "Olá! Gostaria de fazer meu pedido:\n\n";
+    let total = 0;
+
+    carrinho.forEach(produto => {
+        let subtotal = produto.preco * produto.quantidade;
+
+        mensagem += `${produto.quantidade}x ${produto.nome} - R$ ${subtotal.toFixed(2)}\n`;
+
+        total += subtotal;
+    });
+
+    mensagem += `\nTOTAL: R$ ${total.toFixed(2)}`;
+    mensagem += "\n\nAguardo confirmação!";
+
+    // SUBSTITUA PELO WHATSAPP DA HAMBURGUERIA
+    let telefone = "5511999999999";
+
+    window.open(
+        "https://wa.me/" + telefone + "?text=" +
+        encodeURIComponent(mensagem),
+        "_blank"
+    );
+}
+</script>
 
 </body>
 </html>
